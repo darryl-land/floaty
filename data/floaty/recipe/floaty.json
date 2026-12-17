@@ -1,0 +1,36 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    { "item": "minecraft:wind_charge" },
+    { "item": "minecraft:wind_charge" },
+    { "item": "minecraft:wind_charge" },
+    { "item": "minecraft:wind_charge" },
+    { "item": "minecraft:egg" },
+    { "item": "minecraft:wind_charge" },
+    { "item": "minecraft:wind_charge" },
+    { "item": "minecraft:nether_star" },
+    { "item": "minecraft:wind_charge" }
+  ],
+  "result": {
+    "id": "minecraft:egg",
+    "count": 1,
+    "components": {
+      "minecraft:item_name": "Floaty",
+      "minecraft:enchantments": {
+          "levels": {
+              "minecraft:knockback": 255,
+              "minecraft:wind_burst": 255
+          },
+          "show_in_tooltip": false
+      },
+      "aeronautics:levitating": {
+          "replace": false,
+          "values": [
+              "floaty:floaty"
+          ]
+      },
+      "minecraft:enchantment_glint_override": false
+    }
+  }
+}
+
